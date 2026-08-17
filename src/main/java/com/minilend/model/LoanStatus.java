@@ -5,6 +5,7 @@ package com.minilend.model;
  */
 public enum LoanStatus {
     APPLIED,
+    UNDER_REVIEW,
     OFFERED,
     APPROVED,
     DISBURSED,
